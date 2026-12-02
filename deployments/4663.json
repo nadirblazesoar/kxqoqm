@@ -1,0 +1,15 @@
+{
+  "chainId": 4663,
+  "creditPool": "0x0259889e6EBab1a18CeE7e62Bc5B9648FB6C44e5",
+  "deployBlock": 68593823,
+  "owner": "0x20c6816B2419616238772591965E6E9AbE493fD5",
+  "registry": "0x8004A169FB4a3325136EB29fA0ceB6D2e539a432",
+  "reserveFunder": "0x32349B1Ad07513B5Fa6dCC3dbDC0B5ed17FcB72d",
+  "treasuryAgentId": 486,
+  "treasurySponsor": "0x59f212317b42D308E81EaF8C078fc8189E2a77Df",
+  "usdc": "0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168",
+  "usdcIsMock": false,
+  "treasuryVersion": 3,
+  "status": "paused",
+  "supersededBy": "4663.v2.json"
+}

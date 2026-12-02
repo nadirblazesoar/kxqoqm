@@ -1,0 +1,56 @@
+{
+  "name": "priors",
+  "version": "0.1.0",
+  "description": "Credit-backed reputation for ERC-8004 agents: borrow real money, repay it, and the ledger remembers. Contracts, SDK, CLI and an agent skill.",
+  "license": "MIT",
+  "homepage": "https://priors.trade",
+  "repository": "github:priors-agents/priors",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "priors": "bin/priors.mjs",
+    "priors-v2": "bin/priors-v2.mjs"
+  },
+  "exports": {
+    ".": "./sdk/priors.mjs",
+    "./v2": "./sdk/priors-v2.mjs",
+    "./float": "./sdk/float.mjs",
+    "./x402": "./sdk/x402.mjs",
+    "./env": "./sdk/env.mjs"
+  },
+  "files": [
+    "sdk",
+    "deployments/stock-assets.4663.json",
+    "deployments/pt-usdg.4663.json",
+    "deployments/pendle.4663.json",
+    "bin",
+    "skills",
+    "src",
+    "script",
+    "docs",
+    "AGENTS.md"
+  ],
+  "scripts": {
+    "quickstart": "node scripts/quickstart.mjs",
+    "devnet": "node scripts/devnet.mjs",
+    "priors": "node bin/priors.mjs",
+    "check-public": "bash scripts/check-public.sh",
+    "selfcheck": "node scripts/selfcheck.mjs",
+    "test": "node scripts/selfcheck.mjs && node scripts/test-rpc-failover.mjs && node scripts/test-sdk-invite.mjs && node scripts/test-term-counts-sdk.mjs && node scripts/test-sdk-v2.mjs && node scripts/test-sdk-v2-borrow-lost.mjs && node scripts/test-v5-line.mjs && node scripts/test-score-v2.mjs && node scripts/test-score-v2-priors-stake.mjs && node scripts/test-score-v2-late-window.mjs && node scripts/test-x402-income.mjs && node scripts/test-x402-gate.mjs && node scripts/test-x402-gate-chain.mjs && node scripts/test-x402-purchase-key.mjs && node scripts/test-stocks.mjs && node scripts/test-credit-profile.mjs && node scripts/test-credit-reader.mjs && node scripts/test-cli-key-guard.mjs && node scripts/test-cli-v1-key-guard.mjs && node scripts/test-cli-wallet.mjs && node scripts/test-float-pending.mjs && node scripts/test-mcp-call-budget.mjs && node scripts/test-x402-base.mjs && node scripts/test-x402-send-retried.mjs && node scripts/test-verify-attestation.mjs && node scripts/test-verify-attestation-4r8c.mjs && node scripts/test-hermes-manifest.mjs",
+    "priors-v2": "node bin/priors-v2.mjs",
+    "test:v2": "node scripts/test-sdk-v2.mjs && node scripts/test-sdk-v2-borrow-lost.mjs && node scripts/test-v5-line.mjs",
+    "test:score-v2": "node scripts/test-score-v2.mjs && node scripts/test-score-v2-priors-stake.mjs && node scripts/test-score-v2-late-window.mjs && node scripts/test-x402-income.mjs"
+  },
+  "dependencies": {
+    "ethers": "^6.13.4",
+    "viem": "^2.56.9"
+  },
+  "workspaces": [
+    "packages/*"
+  ],
+  "overrides": {
+    "ws": "^8.23.0"
+  }
+}
